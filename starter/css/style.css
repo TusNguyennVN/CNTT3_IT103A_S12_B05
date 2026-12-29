@@ -187,7 +187,7 @@ main {
     flex-basis: 40%;
   }
 }
-
+/* Máy tính để bàn, bề rộng từ 1024 px: đầu trang và điều hướng nằm ngang, hiện khung lọc, lưới bốn cột */
 @media (min-width: 1024px) {
   .site-header {
     flex-direction: row;
